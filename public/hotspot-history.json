@@ -1,58 +1,6 @@
 {
-  "updatedAt": "2026-12-03T15:13:12.420Z",
+  "updatedAt": "2026-12-04T21:05:17.357Z",
   "snapshots": [
-    {
-      "date": "2026-11-26",
-      "capturedAt": "2026-11-26T21:49:00.209Z",
-      "observedAt": "2026-11-26T17:13:00Z",
-      "sensors": [
-        "NOAA-20"
-      ],
-      "hotspots": [
-        {
-          "lat": -1.453,
-          "lon": 127.438,
-          "confidence": 71,
-          "frp": 6.7,
-          "sensor": "NOAA-20"
-        },
-        {
-          "lat": -1.461,
-          "lon": 127.436,
-          "confidence": 28,
-          "frp": 4.2,
-          "sensor": "NOAA-20"
-        },
-        {
-          "lat": -1.708,
-          "lon": 128.042,
-          "confidence": 54,
-          "frp": 4.8,
-          "sensor": "NOAA-20"
-        },
-        {
-          "lat": -3.739,
-          "lon": 122.031,
-          "confidence": 21,
-          "frp": 3.3,
-          "sensor": "NOAA-20"
-        },
-        {
-          "lat": -3.872,
-          "lon": 122.408,
-          "confidence": 54,
-          "frp": 4.2,
-          "sensor": "NOAA-20"
-        },
-        {
-          "lat": -3.902,
-          "lon": 122.418,
-          "confidence": 62,
-          "frp": 4.8,
-          "sensor": "NOAA-20"
-        }
-      ]
-    },
     {
       "date": "2026-11-27",
       "capturedAt": "2026-11-27T21:31:37.019Z",
@@ -219,6 +167,15 @@
       "date": "2026-12-03",
       "capturedAt": "2026-12-03T15:13:12.420Z",
       "observedAt": "2026-12-03T07:27:00Z",
+      "sensors": [
+        "NOAA-20"
+      ],
+      "hotspots": []
+    },
+    {
+      "date": "2026-12-04",
+      "capturedAt": "2026-12-04T21:05:17.357Z",
+      "observedAt": "2026-12-04T19:37:00Z",
       "sensors": [
         "NOAA-20"
       ],
