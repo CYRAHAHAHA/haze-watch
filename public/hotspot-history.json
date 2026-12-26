@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-25T18:54:52.854Z",
+  "updatedAt": "2026-12-26T17:47:25.729Z",
   "snapshots": [
-    {
-      "date": "2026-12-19",
-      "capturedAt": "2026-12-19T17:14:02.903Z",
-      "observedAt": "2026-12-19T07:27:00Z",
-      "sensors": [
-        "NOAA-20"
-      ],
-      "hotspots": []
-    },
     {
       "date": "2026-12-20",
       "capturedAt": "2026-12-20T17:27:25.895Z",
@@ -84,6 +75,93 @@
           "lon": 103.788,
           "confidence": 69,
           "frp": 9.4,
+          "sensor": "NOAA-20"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "capturedAt": "2026-12-26T17:47:25.729Z",
+      "observedAt": "2026-12-26T06:53:00Z",
+      "sensors": [
+        "NOAA-20"
+      ],
+      "hotspots": [
+        {
+          "lat": 10.693,
+          "lon": 106.029,
+          "confidence": 60,
+          "frp": 8.6,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 10.639,
+          "lon": 105.623,
+          "confidence": 62,
+          "frp": 9.4,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 10.639,
+          "lon": 105.624,
+          "confidence": 68,
+          "frp": 10.4,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 10.864,
+          "lon": 107.368,
+          "confidence": 61,
+          "frp": 6.1,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 10.686,
+          "lon": 105.839,
+          "confidence": 69,
+          "frp": 14.3,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 10.778,
+          "lon": 106.009,
+          "confidence": 74,
+          "frp": 19.3,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 11.293,
+          "lon": 106.598,
+          "confidence": 80,
+          "frp": 14.9,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 11.294,
+          "lon": 106.601,
+          "confidence": 59,
+          "frp": 12.2,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 11.294,
+          "lon": 106.595,
+          "confidence": 55,
+          "frp": 8.2,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 11.132,
+          "lon": 103.962,
+          "confidence": 61,
+          "frp": 5.4,
+          "sensor": "NOAA-20"
+        },
+        {
+          "lat": 11.446,
+          "lon": 103.762,
+          "confidence": 82,
+          "frp": 20.8,
           "sensor": "NOAA-20"
         }
       ]
